@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover serenity and balance at our modern Yoga Fitness studio. Join our Vinyasa, Restorative, and Meditation classes today.">
+    <title>Yoga Fitness | Find Your Balance</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Serenity<span>Yoga</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#classes" class="nav-link">Classes</a></li>
+                    <li><a href="#coach" class="nav-link">Coach</a></li>
+                    <li><a href="#schedule" class="nav-link">Schedule</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#join" class="btn btn-primary nav-btn">Join Now</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content fade-in">
+                <h1 class="hero-title">Find Your Inner Balance</h1>
+                <p class="hero-subtitle">Experience mindfulness, strength, and serenity in our premium yoga studio designed for your well-being.</p>
+                <div class="hero-buttons">
+                    <a href="#classes" class="btn btn-primary">Explore Classes</a>
+                    <a href="#schedule" class="btn btn-outline">View Schedule</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features / Classes Section -->
+        <section id="classes" class="classes section">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">Our Classes</h2>
+                    <p class="section-desc">Discover the perfect practice for your body and mind.</p>
+                </div>
+
+                <div class="classes-grid">
+                    <div class="class-card fade-in">
+                        <div class="class-icon">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <h3 class="class-title">Vinyasa Flow</h3>
+                        <p class="class-desc">A dynamic, breath-synchronized practice that builds heat, endurance, and flexibility.</p>
+                    </div>
+
+                    <div class="class-card fade-in" style="transition-delay: 0.1s;">
+                        <div class="class-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="class-title">Restorative</h3>
+                        <p class="class-desc">Deep relaxation and healing through passive stretching supported by props.</p>
+                    </div>
+
+                    <div class="class-card fade-in" style="transition-delay: 0.2s;">
+                        <div class="class-icon">
+                            <i class="fas fa-yin-yang"></i>
+                        </div>
+                        <h3 class="class-title">Meditation</h3>
+                        <p class="class-desc">Guided mindfulness sessions to calm the mind, reduce stress, and enhance focus.</p>
+                    </div>
+
+                    <div class="class-card fade-in" style="transition-delay: 0.3s;">
+                        <div class="class-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3 class="class-title">Power Yoga</h3>
+                        <p class="class-desc">An active and athletic style of yoga adapted from the traditional Ashtanga system.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coach Section -->
+        <section id="coach" class="coach section">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">Meet Your Coach</h2>
+                    <p class="section-desc">Guided by passion, experience, and mindfulness.</p>
+                </div>
+                <div class="coach-profile fade-in" style="text-align: center; max-width: 700px; margin: 0 auto; background-color: var(--clr-white); padding: 3rem 2rem; border-radius: var(--border-radius); box-shadow: var(--box-shadow);">
+                    <div style="width: 120px; height: 120px; border-radius: 50%; background-color: var(--clr-primary); color: var(--clr-white); display: flex; align-items: center; justify-content: center; font-size: 4rem; margin: 0 auto 1.5rem auto;">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3 style="font-size: 2rem; color: var(--clr-text-main); margin-bottom: 0.5rem; font-family: var(--font-heading);">Nishtha Shukla</h3>
+                    <p style="color: var(--clr-primary); font-weight: 500; margin-bottom: 1.5rem; letter-spacing: 1px; text-transform: uppercase; font-size: 0.9rem;">Lead Yoga Coach</p>
+                    <p class="class-desc" style="font-size: 1.05rem; line-height: 1.7;">
+                        Hi, I am Nishtha. I believe that yoga is for everyone, and my goal is to help you discover the strength of your body and the peace in your mind. Whether you are a beginner or an experienced yogi, I am here to guide you on your journey towards finding balance, flexibility, and inner serenity. Let's practice together!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Schedule Section -->
+        <section id="schedule" class="schedule section bg-light">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">Class Schedule</h2>
+                    <p class="section-desc">Find a time that works for you. Filter by time of day.</p>
+                </div>
+
+                <div class="schedule-filters fade-in">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="morning">Morning</button>
+                    <button class="filter-btn" data-filter="evening">Evening</button>
+                </div>
+
+                <div class="schedule-list fade-in">
+                    <!-- Schedule Item 1 -->
+                    <div class="schedule-item" data-category="morning">
+                        <div class="schedule-time">
+                            <span>07:00 AM</span>
+                            <span class="duration">60 Min</span>
+                        </div>
+                        <div class="schedule-info">
+                            <h4 class="schedule-name">Sunrise Vinyasa</h4>
+                            <p class="schedule-instructor">with Coach Nishtha</p>
+                        </div>
+                        <div class="schedule-action">
+                            <a href="#" class="btn btn-outline btn-sm">Book</a>
+                        </div>
+                    </div>
+
+                    <!-- Schedule Item 2 -->
+                    <div class="schedule-item" data-category="morning">
+                        <div class="schedule-time">
+                            <span>09:00 AM</span>
+                            <span class="duration">90 Min</span>
+                        </div>
+                        <div class="schedule-info">
+                            <h4 class="schedule-name">Power Yoga</h4>
+                            <p class="schedule-instructor">with Coach Nishtha</p>
+                        </div>
+                        <div class="schedule-action">
+                            <a href="#" class="btn btn-outline btn-sm">Book</a>
+                        </div>
+                    </div>
+
+                    <!-- Schedule Item 3 -->
+                    <div class="schedule-item" data-category="evening">
+                        <div class="schedule-time">
+                            <span>05:30 PM</span>
+                            <span class="duration">60 Min</span>
+                        </div>
+                        <div class="schedule-info">
+                            <h4 class="schedule-name">Evening Restorative</h4>
+                            <p class="schedule-instructor">with Coach Nishtha</p>
+                        </div>
+                        <div class="schedule-action">
+                            <a href="#" class="btn btn-outline btn-sm">Book</a>
+                        </div>
+                    </div>
+
+                    <!-- Schedule Item 4 -->
+                    <div class="schedule-item" data-category="evening">
+                        <div class="schedule-time">
+                            <span>07:00 PM</span>
+                            <span class="duration">45 Min</span>
+                        </div>
+                        <div class="schedule-info">
+                            <h4 class="schedule-name">Guided Meditation</h4>
+                            <p class="schedule-instructor">with Coach Nishtha</p>
+                        </div>
+                        <div class="schedule-action">
+                            <a href="#" class="btn btn-outline btn-sm">Book</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">Serenity<span>Yoga</span></a>
+                <p class="footer-desc">Creating space for mindfulness and movement in the heart of the city.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#classes">Classes</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#">About Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Zen Avenue, Wellness City</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> hello@serenityyoga.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Newsletter</h4>
+                <p class="footer-desc">Subscribe for the latest updates and wellness tips.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Serenity Yoga. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
