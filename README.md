@@ -2,4 +2,4 @@
 <br>
 Welcome to Yoga-Fitness
 <br>
-Meet the Coach 
+Meet the Coach -(Nishtha Shukla)
